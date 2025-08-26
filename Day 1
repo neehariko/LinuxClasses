@@ -1,0 +1,19 @@
+Capture errors and regular o/p to same file using cat
+
+cat 2> 1&
+2> to capture error 
+1& to capture o/p to another file
+
+ls > myoutput #redirect to file
+
+ls -j 2> myerror
+ls file1 file2 >myerror1 2>&1
+
+ls -l
+
+users , groups , others  -> read -4  , write -2 , execute - 1
+
+permissions while using root and user are different 
+
+root : file: 644  directory : 755
+user : file : 664 dir: 775
